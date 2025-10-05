@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="1200" height="1200">
+  <defs>
+    <style>
+      .navy{fill:#0B345A;}
+      .blue{fill:#1E6AA8;}
+      .ink{fill:#0C1325;}
+      .orange{fill:#F59E0B;}
+      .red{fill:#C81E1E;}
+      .white{fill:#FFFFFF;}
+      .gray{fill:#7C8697;}
+      .shadow{filter:url(#shadow);}
+    </style>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.18"/>
+    </filter>
+    <!-- Clip for middle stepped tower -->
+    <clipPath id="stepClip">
+      <!-- stepped shape -->
+      <path d="M0,0 h95 v18 h26 v18 h26 v18 h26 v18 h0 v390 h-173z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base swoosh (ring) -->
+  <g transform="translate(60,470)">
+    <path d="M100,65c110,40 260,35 330,0 8-4 15,8 7,14-94,64-277,70-372,0-7-5 0-18 8-14z" class="navy"/>
+  </g>
+
+  <!-- Buildings -->
+  <g transform="translate(80,40)" class="shadow">
+    <!-- Left building: windows tower -->
+    <g transform="translate(0,90)">
+      <rect x="0" y="0" width="130" height="360" rx="8" class="blue"/>
+      <!-- windows -->
+      <g class="white" transform="translate(18,18)">
+        <!-- 8 rows x 4 cols -->
+        <g>
+          <!-- generate manually -->
+          <rect x="0"  y="0"   width="18" height="10" rx="3"/>
+          <rect x="28" y="0"   width="18" height="10" rx="3"/>
+          <rect x="56" y="0"   width="18" height="10" rx="3"/>
+          <rect x="84" y="0"   width="18" height="10" rx="3"/>
+
+          <rect x="0"  y="26"  width="18" height="10" rx="3"/>
+          <rect x="28" y="26"  width="18" height="10" rx="3"/>
+          <rect x="56" y="26"  width="18" height="10" rx="3"/>
+          <rect x="84" y="26"  width="18" height="10" rx="3"/>
+
+          <rect x="0"  y="52"  width="18" height="10" rx="3"/>
+          <rect x="28" y="52"  width="18" height="10" rx="3"/>
+          <rect x="56" y="52"  width="18" height="10" rx="3"/>
+          <rect x="84" y="52"  width="18" height="10" rx="3"/>
+
+          <rect x="0"  y="78"  width="18" height="10" rx="3"/>
+          <rect x="28" y="78"  width="18" height="10" rx="3"/>
+          <rect x="56" y="78"  width="18" height="10" rx="3"/>
+          <rect x="84" y="78"  width="18" height="10" rx="3"/>
+
+          <rect x="0"  y="104" width="18" height="10" rx="3"/>
+          <rect x="28" y="104" width="18" height="10" rx="3"/>
+          <rect x="56" y="104" width="18" height="10" rx="3"/>
+          <rect x="84" y="104" width="18" height="10" rx="3"/>
+
+          <rect x="0"  y="130" width="18" height="10" rx="3"/>
+          <rect x="28" y="130" width="18" height="10" rx="3"/>
+          <rect x="56" y="130" width="18" height="10" rx="3"/>
+          <rect x="84" y="130" width="18" height="10" rx="3"/>
+
+          <rect x="0"  y="156" width="18" height="10" rx="3"/>
+          <rect x="28" y="156" width="18" height="10" rx="3"/>
+          <rect x="56" y="156" width="18" height="10" rx="3"/>
+          <rect x="84" y="156" width="18" height="10" rx="3"/>
+
+          <rect x="0"  y="182" width="18" height="10" rx="3"/>
+          <rect x="28" y="182" width="18" height="10" rx="3"/>
+          <rect x="56" y="182" width="18" height="10" rx="3"/>
+          <rect x="84" y="182" width="18" height="10" rx="3"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Middle building: stepped vertical stripes -->
+    <g transform="translate(115,0)">
+      <g clip-path="url(#stepClip)">
+        <rect x="0" y="0" width="173" height="450" class="white"/>
+        <g class="ink">
+          <rect x="0"   y="0" width="18" height="450"/>
+          <rect x="36"  y="0" width="18" height="450"/>
+          <rect x="72"  y="0" width="18" height="450"/>
+          <rect x="108" y="0" width="18" height="450"/>
+          <rect x="144" y="0" width="18" height="450"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Right building: narrow with diagonal top -->
+    <g transform="translate(300,120)">
+      <path d="M0,330 L0,30 L55,0 L55,330 Z" class="blue"/>
+      <g class="white">
+        <rect x="10" y="50"  width="18" height="14" rx="3"/>
+        <rect x="10" y="80"  width="18" height="14" rx="3"/>
+        <rect x="10" y="110" width="18" height="14" rx="3"/>
+        <rect x="10" y="140" width="18" height="14" rx="3"/>
+        <rect x="10" y="170" width="18" height="14" rx="3"/>
+        <rect x="10" y="200" width="18" height="14" rx="3"/>
+        <rect x="10" y="230" width="18" height="14" rx="3"/>
+        <rect x="10" y="260" width="18" height="14" rx="3"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Letters R & D overlaid (superpuestos) -->
+  <g transform="translate(155,240)" class="shadow">
+    <!-- R (orange), slightly left over buildings -->
+    <text x="0" y="0" font-family="Poppins, Montserrat, Arial Black, sans-serif"
+          font-size="180" font-weight="900" class="orange" transform="translate(0,120)">R</text>
+
+    <!-- Ampersand on white disc to mimic overlapped mark -->
+    <g transform="translate(150,84)">
+      <circle cx="0" cy="0" r="52" class="white"/>
+      <path d="M36,-10 A32,32 0 1,1 -28,28" class="gray"/>
+      <text x="-24" y="24" font-family="Poppins, Montserrat, Arial Black, sans-serif"
+            font-size="120" font-weight="800" class="ink">&amp;</text>
+    </g>
+
+    <!-- D (red), to the right -->
+    <text x="250" y="120" font-family="Poppins, Montserrat, Arial Black, sans-serif"
+          font-size="180" font-weight="900" class="red">D</text>
+  </g>
+</svg>
